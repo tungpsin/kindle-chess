@@ -12,3 +12,4 @@ src/embedded_assets.cpp
 *.swp
 shots/
 *.png
+!docs/*.png

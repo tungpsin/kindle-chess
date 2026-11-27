@@ -6,6 +6,18 @@ KindleChess is designed specifically for E Ink displays, providing a clean, dist
 
 ---
 
+## Screenshots
+
+| Main board — opening detection, engine evaluation and captured pieces | Training mode — Danish Gambit lesson with scripted replies |
+| --- | --- |
+| ![Main board](docs/screenshot-main.png) | ![Training lesson](docs/screenshot-training.png) |
+
+| Training picker — seven levels, fifty exercises |
+| --- |
+| ![Training levels](docs/screenshot-training-picker.png) |
+
+---
+
 ## Features
 
 ### Chess Gameplay
