@@ -1,0 +1,1135 @@
+[
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+    "title": "Chiếu hết - hàng cuối",
+    "text": "Chiếu hết 1 nước: đưa xe lên hàng 8",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "7k/R7/8/8/8/8/8/1R5K w - - 0 1",
+    "title": "Chiếu hết bằng hai xe",
+    "text": "Chiếu hết 1 nước bằng hai xe",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "title": "Chiếu hết kiểu kẹt (mã)",
+    "text": "Chiếu hết 1 nước bằng mã (kiểu kẹt)",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "7k/8/6K1/8/8/8/8/Q7 w - - 0 1",
+    "title": "Chiếu hết bằng hậu",
+    "text": "Chiếu hết 1 nước bằng hậu",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q2K w - - 0 1",
+    "title": "Chiếu hết bằng hậu - hàng cuối",
+    "text": "Chiếu hết 1 nước bằng hậu ở hàng cuối",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "6k1/5ppp/8/8/8/8/8/R2Q2K1 w - - 0 1",
+    "title": "Chiếu hết bằng hậu và xe",
+    "text": "Chiếu hết khi có cả hậu và xe",
+    "steps": []
+  },
+  {
+    "level": 1,
+    "type": "mate1",
+    "fen": "7k/5P1P/6K1/8/8/8/8/8 w - - 0 1",
+    "title": "Chiếu hết khi phong cấp tốt",
+    "text": "Đưa tốt lên cuối cùng để chiếu hết",
+    "steps": []
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Khai cuộc Ý",
+    "text": "Chơi khai cuộc Ý (Cơ bản) với quân Trắng",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Chiếm ô trung tâm - đừng để Đen chiếm trước!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra: nó tấn công tốt e5 của Đen."
+      },
+      {
+        "move": "f1c4",
+        "reply": "",
+        "note": "Tượng nhắm thẳng vào f7 - điểm yếu của Đen!"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Khai cuộc Tây Ban Nha",
+    "text": "Chơi khai cuộc Tây Ban Nha (Ruy Lopez)",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Chiếm trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Mã ra trung tâm: an toàn và tấn công."
+      },
+      {
+        "move": "f1b5",
+        "reply": "",
+        "note": "Tượng dồn tấn công - dồn vua đen vào góc!"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Khai cuộc Scotch",
+    "text": "Chơi khai cuộc Scotch - mở nhanh tấn công",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Chiếm trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Mã ra trung tâm."
+      },
+      {
+        "move": "d2d4",
+        "reply": "",
+        "note": "Mở tấn công bằng tốt - Đen phải suy nghĩ ngay!"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Phòng thủ Sicilian",
+    "text": "Đối thủ đi Sicilian - trả lời cẩn thận",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "c7c5",
+        "note": "Đen tấn công từ bên cánh vua!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "d7d6",
+        "note": "Phát mã để giữ vững trung tâm."
+      },
+      {
+        "move": "d2d4",
+        "reply": "c5d4",
+        "note": "Mở tấn công! Đen ăn tốt - giờ mã của bạn vào việc."
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Phòng thủ Pháp",
+    "text": "Phòng thủ Pháp - vững chắc nhưng chậm",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e6",
+        "note": "Đen chọn phòng thủ Pháp: dành chỗ, đợi bạn đi sai."
+      },
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Mở tấn công bằng hai tốt."
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Phòng thủ Caro-Kann",
+    "text": "Phòng thủ Caro-Kann - chắc chắn, dễ học",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "c7c6",
+        "note": "Đen phòng thủ Caro-Kann."
+      },
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Đối thủ dồn quân vào trung tâm."
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Hậu",
+    "text": "Gambit Hậu - mời Đen đổi tốt",
+    "steps": [
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Đẩy tốt d4 chiếm không gian."
+      },
+      {
+        "move": "c2c4",
+        "reply": "e7e6",
+        "note": "Chào tốt! Đen thường không ăn vì sợ bị phạt."
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Phòng thủ Cờ Vua",
+    "text": "Phòng thủ Cờ Vua - giữ thế bàn cờ",
+    "steps": [
+      {
+        "move": "d2d4",
+        "reply": "g8f6",
+        "note": "Đen phát mã ra, chuẩn bị phòng thủ."
+      },
+      {
+        "move": "c2c4",
+        "reply": "g7g6",
+        "note": "Mở tấn công bằng tốt c."
+      },
+      {
+        "move": "b1c3",
+        "reply": "",
+        "note": "Mã tới trung tâm chuẩn bị phát đòn."
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "4k3/8/8/1N1q4/8/8/8/4K3 w - - 0 1",
+    "title": "Nhị trùng mã",
+    "text": "Dùng mã tạo nhị trùng: vua và hậu cùng bị đe dọa",
+    "steps": [
+      {
+        "move": "b5c7",
+        "reply": "e8d8",
+        "note": "Mã bị đe dọa - nhảy c7: thoát thân, chiếu vua, dọa hậu!"
+      },
+      {
+        "move": "c7d5",
+        "reply": "",
+        "note": "Ăn hậu! Đen phải đi vua nên không cứu được hậu."
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "4k3/4n3/8/2B5/8/8/8/4R1K1 w - - 0 1",
+    "title": "Ghim quân",
+    "text": "Ghim mã đen vào vua rồi ăn quân đó",
+    "steps": [
+      {
+        "move": "c5e7",
+        "reply": "",
+        "note": "Mã đen bị ghim: đi là vua bị chiếu. Ăn luôn!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "6k1/6pp/8/8/2N5/1B6/8/6K1 w - - 0 1",
+    "title": "Đòn phối hợp",
+    "text": "Đưa một quân ra khỏi đường để quân khác chiếu",
+    "steps": [
+      {
+        "move": "c4d6",
+        "reply": "g8h8",
+        "note": "Mã rời đường chéo - tượng bên trái bất ngờ chiếu!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "4k3/8/8/3q4/8/2N5/4P3/4K3 w - - 0 1",
+    "title": "Treo hậu",
+    "text": "Quân đen không được bảo vệ thì ăn ngay",
+    "steps": [
+      {
+        "move": "c3d5",
+        "reply": "",
+        "note": "Hậu đen lơ ngóng - mã ăn là thắng hậu!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "4k3/8/8/8/8/8/2Kp4/8 w - - 0 1",
+    "title": "Vua ăn tốt",
+    "text": "Tốt đen tiến sát và không ai bảo vệ: vua ăn luôn",
+    "steps": [
+      {
+        "move": "c2d2",
+        "reply": "",
+        "note": "Tốt đen vừa bước tới - vua trắng ăn luôn!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "r4rk1/5ppp/8/8/8/8/8/4R1K1 w - - 0 1",
+    "title": "Xe vào hàng 7",
+    "text": "Hàng 7 là hàng đen yếu nhất: đưa xe vào đó",
+    "steps": [
+      {
+        "move": "e1e7",
+        "reply": "a8b8",
+        "note": "Xe lao vào hàng 7 - uy hiếp cả hàng trên!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "5r1k/5ppp/8/8/8/8/8/R5RK w - - 0 1",
+    "title": "Chiếu mạng lưới",
+    "text": "Chiếu bằng xe để vua không có đường lùi",
+    "steps": [
+      {
+        "move": "a1a8",
+        "reply": "",
+        "note": "Xe lên hàng 8 - vua đen bị kẹt không lối thoát!"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "type": "sequence",
+    "fen": "r4rk1/pp3ppp/8/8/8/8/PP3PPP/R4RK1 w - - 0 1",
+    "title": "Đưa xe vào cột mở",
+    "text": "Cột d không có tốt nào: đưa xe vào đó",
+    "steps": [
+      {
+        "move": "a1d1",
+        "reply": "g8h8",
+        "note": "Xe chiếm cột d - cột trống, uy hiếp hàng 8!"
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "type": "sequence",
+    "fen": "r1bqk2r/ppp1nppp/2p5/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 1",
+    "title": "Tấn công điểm yếu f7",
+    "text": "Tấn công f7 bằng tượng và mã",
+    "steps": [
+      {
+        "move": "f3g5",
+        "reply": "d8d6",
+        "note": "Mã nhảy g5 - đe dọa f7!"
+      },
+      {
+        "move": "g5f7",
+        "reply": "e8d7",
+        "note": "Mã ăn f7! Bạn thắng một tốt."
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "type": "sequence",
+    "fen": "r4rk1/pp3ppp/8/8/8/8/PPP2PPP/4R1K1 w - - 0 1",
+    "title": "Xe xâm nhập",
+    "text": "Đưa xe vào hàng 7 để uy hiếp",
+    "steps": [
+      {
+        "move": "e1e7",
+        "reply": "a8e8",
+        "note": "Xe lao vào hàng 7 - Đen phải dồn quân chống đỡ."
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "type": "sequence",
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 1",
+    "title": "Mở trung tâm",
+    "text": "Kế hoạch khai cuộc Ý: chuẩn bị rồi mở tốt d4",
+    "steps": [
+      {
+        "move": "c2c3",
+        "reply": "g8f6",
+        "note": "Chuẩn bị d4: tốt c3 giữ chỗ cho tốt bạn."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Mở trung tâm! Đen ăn tốt - chuyện bình thường."
+      },
+      {
+        "move": "c3d4",
+        "reply": "",
+        "note": "Ăn lại tốt - trung tâm và tượng c4 đều mạnh."
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "type": "sequence",
+    "fen": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1BP2/PPPQ2PP/R3KB1R w KQ - 0 1",
+    "title": "Dồn tấn công vào cánh vua",
+    "text": "Gom quân đông vào cánh vua đen",
+    "steps": [
+      {
+        "move": "d4f5",
+        "reply": "g7h6",
+        "note": "Mã nhảy vào vị trí mạnh trên cánh vua."
+      },
+      {
+        "move": "f1b5",
+        "reply": "c8d7",
+        "note": "Tượng dồn tấn công - vua đen đang chật hẹp."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Đan Mạch",
+    "text": "Mất 3 tốt đổi lấy đòn tấn công khủng khiếp",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt e - Đen đối đáp ngang."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Chào tốt d4! Mục tiêu: tốc độ phát quân."
+      },
+      {
+        "move": "c2c3",
+        "reply": "d4c3",
+        "note": "Chào tiếp! Đen ăn mãn nguyện - nhưng trung tâm sắp thuộc về bạn."
+      },
+      {
+        "move": "f1c4",
+        "reply": "c3b2",
+        "note": "Tượng c4 nhắm f7! Đen ăn nốt tốt b2 thì..."
+      },
+      {
+        "move": "c1b2",
+        "reply": "",
+        "note": "Ăn lại tốt: hai tượng chĩa thẳng vào vua Đen. Mất 3 tốt, lấy đòn tấn công!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Vua",
+    "text": "Cổ điển nhất: mất tốt f4, mở cột f",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Tốt trung tâm chuẩn."
+      },
+      {
+        "move": "f2f4",
+        "reply": "e5f4",
+        "note": "Gambit Vua: mời Đen ăn tốt f4!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "g8f6",
+        "note": "Mã f3 chặn hậu Đen xét h4, vừa phát quân. Cột f mở - đòn tấn công bắt đầu!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Scotland",
+    "text": "Mất 1 tốt: trung tâm + tượng nhắm f7",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Tốt trung tâm chuẩn."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Đen ăn tốt - cột d mở toang cho bạn!"
+      },
+      {
+        "move": "f1c4",
+        "reply": "g8f6",
+        "note": "Tượng c4 nhắm f7. Hai quân phát, trung tâm mạnh, còn nhắm cả f7!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Evans",
+    "text": "Tốt b4 làm mồi đuổi tượng, thắng tempo",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "f1c4",
+        "reply": "f8c5",
+        "note": "Khai cuộc Ý kinh điển."
+      },
+      {
+        "move": "b2b4",
+        "reply": "c5b4",
+        "note": "Gambit Evans: tốt b4 làm mồi để đuổi tượng Đen - thắng một nước!"
+      },
+      {
+        "move": "c2c3",
+        "reply": "b4a5",
+        "note": "c3 chuẩn bị d4: tượng Đen phải chạy trốn, trung tâm Khổng Lồ sắp thành."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Trung tâm",
+    "text": "Hậu ăn tốt rồi lùi an toàn",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Đen ăn tốt - cột d mở!"
+      },
+      {
+        "move": "d1d4",
+        "reply": "b8c6",
+        "note": "Hậu ăn lại tốt d4: quân Đen phải đuổi hậu ngay!"
+      },
+      {
+        "move": "d4e3",
+        "reply": "",
+        "note": "Hậu lùi an toàn e3 - vẫn nhắm cánh hậu Đen. Bạn phát quân nhanh hơn một nhịp!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Vienna",
+    "text": "Mã c3 + mời tốt f4 mở trung tâm",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "b1c3",
+        "reply": "g8f6",
+        "note": "Vienna: mã ra trước, kín đáo."
+      },
+      {
+        "move": "f2f4",
+        "reply": "d7d5",
+        "note": "Vienna Gambit: mời tốt f4 + đe dọa trung tâm!"
+      },
+      {
+        "move": "f4e5",
+        "reply": "f6e4",
+        "note": "Đen ăn mã e4?! Bạn ăn lại hai tốt trung tâm d5 và e5!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "",
+        "note": "Mã phát ra, đe dọa mã e4 - Đen phải trả lại quân. Trung tâm áp đảo!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Ponziani",
+    "text": "Chuẩn bị d4 âm thầm, giành tempo",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "c2c3",
+        "reply": "g8f6",
+        "note": "Ponziani: chuẩn bị d4 âm thầm."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Đen ăn tốt!"
+      },
+      {
+        "move": "c3d4",
+        "reply": "",
+        "note": "Ăn lại - hai tốt trung tâm và nước phát quân nhanh hơn. Đen lãng phí thời gian!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Tượng",
+    "text": "Tượng ra trước rồi mời tốt d4",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "f1c4",
+        "reply": "g8f6",
+        "note": "Tượng ra trước - nhắm f7 luôn!"
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Gambit: Đen ăn tốt!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "",
+        "note": "Mã phát ra - mọi quân nhảy vào cuộc chơi, tốt chỉ là mồi nhỏ."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Hậu chấp nhận",
+    "text": "Cho tốt c4 lấy đôi tốt trung tâm",
+    "steps": [
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Chiếm trung tâm bằng tốt d4."
+      },
+      {
+        "move": "c2c4",
+        "reply": "d5c4",
+        "note": "Đen chấp nhận gambit - ăn tốt c4!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "g8f6",
+        "note": "Phát mã, chuẩn bị e4."
+      },
+      {
+        "move": "e2e4",
+        "reply": "",
+        "note": "Tốt e4! Hai tốt trung tâm + phát nhanh hơn - lợi thế đền đáp xứng đáng."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Smith-Morra",
+    "text": "Phá Sicilian bằng hai lời mời tốt",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "c7c5",
+        "note": "Đen chơi Sicilian."
+      },
+      {
+        "move": "d2d4",
+        "reply": "c5d4",
+        "note": "Smith-Morra: mời tốt để phá Sicilian!"
+      },
+      {
+        "move": "c2c3",
+        "reply": "d4c3",
+        "note": "Chào tiếp! Xe d1 sắp ra cột d."
+      },
+      {
+        "move": "b1c3",
+        "reply": "b8c6",
+        "note": "Mã ăn lại. Đen giữ 1 tốt nhưng: trung tâm của bạn, cột d mở, quân phát nhanh - Sicilian bị nhốt!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Albin (Đen)",
+    "text": "Đen mời tốt e5 lập chốt d4",
+    "steps": [
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Đen chơi chắc trung tâm."
+      },
+      {
+        "move": "c2c4",
+        "reply": "e7e5",
+        "note": "Gambit Albin: Đen mời tốt e5!"
+      },
+      {
+        "move": "d4e5",
+        "reply": "d5d4",
+        "note": "Đen ăn tốt rồi đẩy d4 - chốt chặn giữa bàn cờ!"
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Trắng phát mã - chốt d4 của Đen kiểm soát c3 và e3. Mất 1 tốt, lấy không gian!"
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Gambit Budapest (Đen)",
+    "text": "Mã g4 nhắm f2 và hậu d1",
+    "steps": [
+      {
+        "move": "d2d4",
+        "reply": "g8f6",
+        "note": "Trắng chiếm trung tâm bằng d4."
+      },
+      {
+        "move": "c2c4",
+        "reply": "e7e5",
+        "note": "Gambit Budapest: Đen mời tốt e5 bất ngờ!"
+      },
+      {
+        "move": "d4e5",
+        "reply": "f6g4",
+        "note": "Đen lấy tốt và nhảy mã g4 - nhắm f2 và hậu d1!"
+      },
+      {
+        "move": "b1c3",
+        "reply": "b8c6",
+        "note": "Trắng phải phòng thủ - Đen có thế trận tấn công thú vị dù mất 1 tốt."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Từ chối Gambit Vua",
+    "text": "Không tham tốt: phát tượng c5",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "f2f4",
+        "reply": "f8c5",
+        "note": "Đen chơi Gambit Vua - bạn KHÔNG ăn tốt f4! Tượng c5 phát quân + chặn hậu xét h4."
+      },
+      {
+        "move": "g1f3",
+        "reply": "",
+        "note": "Mã f3 giữ trung tâm - lợi thế tốt e5 của bạn an toàn."
+      }
+    ]
+  },
+  {
+    "level": 6,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Đối phó Gambit Evans",
+    "text": "Rút tượng đúng ô b6, không tham b2",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "f1c4",
+        "reply": "f8c5",
+        "note": "Khai cuộc Ý kinh điển."
+      },
+      {
+        "move": "b2b4",
+        "reply": "c5b6",
+        "note": "Đen mời Gambit Evans! Rút tượng ĐÚNG ô b6 - giữ đường chéo a7-g1."
+      },
+      {
+        "move": "c2c3",
+        "reply": "g8f6",
+        "note": "Đừng tham tốt b2! d4 của Trắng mạnh nhưng bạn đã phát quân an toàn."
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Phát quân nhanh hơn",
+    "text": "Đếm quân phát: nhiều hơn là thắng thế",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "a7a6",
+        "note": "Đen đi cánh - bạn phát mã!"
+      },
+      {
+        "move": "f1c4",
+        "reply": "h7h6",
+        "note": "Đen vẫn mải cánh hậu - tượng c4 nhắm f7!"
+      },
+      {
+        "move": "b1c3",
+        "reply": "",
+        "note": "Đếm nhé: bạn phát 3 quân, Đen chỉ đi 3 tốt cạnh. Lợi thế phát triển là lợi thế thật!"
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Chiếm trung tâm",
+    "text": "Tiến binh Pháp: không gian là lợi thế",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e6",
+        "note": "Đen chọn Phòng thủ Pháp."
+      },
+      {
+        "move": "d2d4",
+        "reply": "d7d5",
+        "note": "Trắng lập đôi tốt trung tâm."
+      },
+      {
+        "move": "e4e5",
+        "reply": "c7c5",
+        "note": "Tiến tốt e5: chiếm không gian, nhốt quân Đen bên kia bàn cờ!"
+      },
+      {
+        "move": "c2c3",
+        "reply": "",
+        "note": "c3 chặn tốt c5 - trung tâm thuộc quyền bạn."
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Vua vào an toàn sớm",
+    "text": "Rôa sớm: vua an toàn, xe ra cột giữa",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "f1c4",
+        "reply": "f8c5",
+        "note": "Tượng nhắm f7."
+      },
+      {
+        "move": "e1g1",
+        "reply": "g8f6",
+        "note": "Rôa! Vua vào an toàn, xe h1 ra cột giữa. Đen mới bắt đầu lo phát quân!"
+      }
+    ]
+  },
+  {
+    "level": 7,
+    "type": "sequence",
+    "fen": "start",
+    "title": "Trung tâm kiểu Ý",
+    "text": "c3 và d4: đôi tốt trung tâm lý tưởng",
+    "steps": [
+      {
+        "move": "e2e4",
+        "reply": "e7e5",
+        "note": "Mở tốt trung tâm."
+      },
+      {
+        "move": "g1f3",
+        "reply": "b8c6",
+        "note": "Phát mã ra."
+      },
+      {
+        "move": "f1c4",
+        "reply": "f8c5",
+        "note": "Tượng nhắm f7."
+      },
+      {
+        "move": "c2c3",
+        "reply": "g8f6",
+        "note": "Chuẩn bị d4."
+      },
+      {
+        "move": "d2d4",
+        "reply": "e5d4",
+        "note": "Mở trung tâm!"
+      },
+      {
+        "move": "c3d4",
+        "reply": "",
+        "note": "Hai tốt trung tâm e4+d4, hai tượng nhắm vua Đen - trung tâm lý tưởng của khai cuộc Ý!"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "type": "sequence",
+    "fen": "8/8/8/8/8/7k/8/2QK4 w - - 0 1",
+    "title": "Vua và Hậu chiếu hết",
+    "text": "Dùng hậu để dồn vua đen vào góc rồi chiếu hết",
+    "steps": [
+      {
+        "move": "c1g5",
+        "reply": "h3h2",
+        "note": "Hậu chắn ngang: vua đen chỉ còn lùi xuống."
+      },
+      {
+        "move": "d1e2",
+        "reply": "h2h3",
+        "note": "Vua trắng đi gần hậu để hỗ trợ."
+      },
+      {
+        "move": "e2f2",
+        "reply": "h3h2",
+        "note": "Vua trắng tiến thêm một bước."
+      },
+      {
+        "move": "g5g2",
+        "reply": "",
+        "note": "Hậu xuống hàng 2 - chiếu hết!"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "type": "sequence",
+    "fen": "8/8/8/8/8/8/7k/2RK4 w - - 0 1",
+    "title": "Vua và Xe chiếu hết",
+    "text": "Dùng xe để dồn vua đen vào góc rồi chiếu hết",
+    "steps": [
+      {
+        "move": "c1c3",
+        "reply": "h2h1",
+        "note": "Xe lên hàng 3 - vua đen bị dồn xuống."
+      },
+      {
+        "move": "d1e2",
+        "reply": "h1g2",
+        "note": "Vua trắng đi gần xe để hỗ trợ."
+      },
+      {
+        "move": "c3d3",
+        "reply": "g2h1",
+        "note": "Xe chắn hàng 3, vua đen bị dồn sang góc."
+      },
+      {
+        "move": "e2f1",
+        "reply": "h1h2",
+        "note": "Vua trắng tiến thêm một bước."
+      },
+      {
+        "move": "f1f2",
+        "reply": "h2h1",
+        "note": "Vua áp sát! Vua đen lùi hết vào góc."
+      },
+      {
+        "move": "d3h3",
+        "reply": "",
+        "note": "Xe chiếu hàng 3 - chiếu hết!"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "type": "sequence",
+    "fen": "8/3P4/8/8/8/7k/8/4K3 w - - 0 1",
+    "title": "Tốt phong cấp",
+    "text": "Đưa tốt tới cuối cùng để thành hậu",
+    "steps": [
+      {
+        "move": "d7d8q",
+        "reply": "h3g4",
+        "note": "Tốt lên hàng 8 - phong cấp thành hậu!"
+      },
+      {
+        "move": "d8f6",
+        "reply": "g4h5",
+        "note": "Hậu đi tới gần vua đen."
+      },
+      {
+        "move": "f6g7",
+        "reply": "h5h4",
+        "note": "Hậu tiếp tục dồn vua đen."
+      },
+      {
+        "move": "e1f2",
+        "reply": "h4h5",
+        "note": "Vua trắng đi tới hỗ trợ hậu."
+      },
+      {
+        "move": "f2f3",
+        "reply": "h5h4",
+        "note": "Vua trắng áp sát!"
+      },
+      {
+        "move": "g7g4",
+        "reply": "",
+        "note": "Hậu chiếu - chiếu hết!"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "type": "sequence",
+    "fen": "8/8/8/k7/8/8/8/6K1 w - - 0 1",
+    "title": "Vua đi vào giữa",
+    "text": "Trong tàn cuộc, vua mạnh nhất khi đứng giữa bàn cờ",
+    "steps": [
+      {
+        "move": "g1f2",
+        "reply": "a5b5",
+        "note": "Vua trắng tiến lên - đừng để vua đứng yên."
+      },
+      {
+        "move": "f2e3",
+        "reply": "b5c5",
+        "note": "Vua trắng áp sát vua đen."
+      },
+      {
+        "move": "e3d3",
+        "reply": "c5b4",
+        "note": "Vua đen bị dồn ra rìa - sắp thua."
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "type": "sequence",
+    "fen": "8/8/8/8/4P3/8/8/4K2k w - - 0 1",
+    "title": "Tốt thông",
+    "text": "Tốt thông không ai chặn được: cứ đẩy thẳng lên",
+    "steps": [
+      {
+        "move": "e4e5",
+        "reply": "h1h2",
+        "note": "Đẩy tốt lên! Không quân nào chặn được."
+      },
+      {
+        "move": "e5e6",
+        "reply": "h2h3",
+        "note": "Tốt tiến tới hàng 6."
+      },
+      {
+        "move": "e6e7",
+        "reply": "h3g4",
+        "note": "Tốt gần phong cấp rồi!"
+      },
+      {
+        "move": "e7e8q",
+        "reply": "g4f5",
+        "note": "Phong cấp thành hậu - thắng!"
+      }
+    ]
+  }
+]

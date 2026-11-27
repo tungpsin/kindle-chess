@@ -1,0 +1,6 @@
+# Placeholder for compatibility with KindleModding Meson examples.
+option('kindle_root_dir', type : 'string', value : '', description : 'Optional mounted Kindle rootfs path')
+
+# UCI engine binary that is compiled into the KindleChess executable.
+# Leave empty to build without an embedded engine.
+option('engine', type : 'string', value : '', description : 'Path to a UCI engine binary to embed')

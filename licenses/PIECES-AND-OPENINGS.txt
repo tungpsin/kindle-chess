@@ -1,0 +1,26 @@
+Chess piece artwork: "cburnett" set (Pieces/svg/, Pieces/cburnett/)
+====================================================================
+
+The default piece set shipped with KindleChess is the well-known
+"cburnett" chess set, drawn by Colin M. L. Burnett.
+
+Source of the SVG files (Pieces/svg/): the KOReader plugin
+"casualkochess.koplugin" (https://github.com/kbarni/casualkochess.koplugin),
+which in turn derives the icons from Colin M. L. Burnett's original set.
+
+License: GPLv2+ (see the koChess upstream README: "Icons derived from:
+Colin M. L. Burnett (GPLv2+)").
+
+The PNG files in Pieces/cburnett/ are rendered from those SVGs with
+scripts/render-piece-set.py (cairosvg) at 256x256 and carry the same
+license.
+
+Opening book: data/aperturas.json
+=================================
+
+The ECO opening list used for opening-name detection is taken from the
+"casualkochess.koplugin" KOReader plugin (data/aperturas.json).
+
+License: the casualkochess plugin is released under the GNU General
+Public License v3 (GPLv3), so this data file is distributed under the
+GPLv3 as well. It is stored as build data, not linked against.

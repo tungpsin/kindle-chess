@@ -1,0 +1,14 @@
+# Build artifacts
+builddir_*/
+dist/
+*.o
+*.zip
+
+# Generated at build time from the engine and the piece artwork
+src/embedded_assets.cpp
+
+# Editor / OS noise
+.DS_Store
+*.swp
+shots/
+*.png
