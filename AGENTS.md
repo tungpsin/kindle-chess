@@ -1,8 +1,8 @@
 # AGENTS.md — quick guide for working on KindleChess
 
 Native C++/GTK2 chess app for jailbroken Kindles (Paperwhite 12, 1072x1448).
-Detailed docs: `README.md` (usage/features), `BUILD.md` (build, packaging,
-simulator, common mistakes), `backlog.md` (planned work).
+Detailed docs: `README.md` (usage/features/credits), `BUILD.md` (build,
+packaging, simulator, common mistakes).
 
 ## Everyday commands
 

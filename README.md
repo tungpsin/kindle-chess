@@ -145,6 +145,11 @@ in a realistic position.
 
 ## Installation
 
+**Prebuilt binaries:** every `v*` tag (e.g. `v0.8.0`) automatically gets a
+GitHub Release with ready-made packages — see the
+[Releases](../../releases) page. Building from source is described in
+[BUILD.md](BUILD.md).
+
 KUAL is not required. The release ships a **single file** that contains the
 game, the UCI engine and the piece artwork.
 

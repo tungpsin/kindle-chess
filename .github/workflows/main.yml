@@ -6,9 +6,11 @@ on:
     branches:
       - main
       - master
+    tags:
+      - "v*"
 
 permissions:
-  contents: read
+  contents: write   # required to create GitHub releases on version tags
 
 env:
   TARGET: kindlehf
@@ -23,6 +25,22 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@v5
+
+      - name: Determine version
+        id: ver
+        run: |
+          set -euo pipefail
+          MESON_VER="$(grep -oP "version: '\K[0-9.]+" meson.build | head -n 1)"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+            RELEASE_TAG="$GITHUB_REF_NAME"
+          else
+            VERSION="$MESON_VER"
+            RELEASE_TAG=""
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "release_tag=$RELEASE_TAG" >> "$GITHUB_OUTPUT"
+          echo "KindleChess version: $VERSION (release tag: '${RELEASE_TAG:-none}')"
 
       - name: Install build dependencies
         run: |
@@ -166,22 +184,58 @@ jobs:
           chmod +x extension/kindlechess/kindlechess.sh
 
           # Produces dist/kindlechess (single file), dist/kindlechess.sh
-          # (runner) and dist/kindlechess-documents.zip (folder bundle).
+          # (runner), dist/kindlechess-documents.zip (folder bundle) and
+          # dist/kindlechess-kual.zip (KUAL bundle).
           ./scripts/package-standalone.sh ./builddir_kindlehf/kindlechess
+          ./scripts/package-kual.sh ./builddir_kindlehf/kindlechess
 
-          echo "Final package:"
-          ls -lh dist/kindlechess-documents.zip
+          echo "Final packages:"
+          ls -lh dist/kindlechess dist/kindlechess.sh \
+            dist/kindlechess-documents.zip dist/kindlechess-kual.zip
 
-          echo "Single file:"
-          ls -lh dist/kindlechess dist/kindlechess.sh
-
-      - name: Upload package
+      - name: Upload package artifact
         uses: actions/upload-artifact@v6
         with:
-          name: kindlechess
+          name: kindlechess-${{ steps.ver.outputs.version }}
           path: |
             dist/kindlechess-documents.zip
+            dist/kindlechess-kual.zip
             dist/kindlechess
             dist/kindlechess.sh
           if-no-files-found: error
           retention-days: 14
+
+      - name: Create GitHub release (version tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.ver.outputs.version }}
+          TAG: ${{ steps.ver.outputs.release_tag }}
+        run: |
+          set -euxo pipefail
+          cat > release-notes.md <<'NOTES'
+          ## KindleChess @@VERSION@@ for Kindle
+
+          Native chess for jailbroken Kindle e-readers (Paperwhite 12, 11th
+          generation, Scribe and the basic Kindle - 32-bit ARM hard-float,
+          firmware 5.16.3 or newer).
+
+          ### Install (single file - no KUAL, no extra libraries)
+          1. Download `kindlechess` and copy it to the Kindle as
+             `/mnt/us/Documents/kindlechess`
+          2. Start it with:
+             `sh /mnt/us/Documents/kindlechess.sh`
+             or: `/lib/ld-linux-armhf.so.3 /mnt/us/Documents/kindlechess`
+
+          The single file contains the game, the Stockfish engine and the
+          piece artwork. Game data is stored in `kindlechess.sdr/` next to it.
+
+          ### Alternative bundles
+          - `kindlechess-documents.zip` - unzip on your computer, copy the
+            `kindlechess` folder to `/mnt/us/Documents/`, start with
+            `sh /mnt/us/Documents/kindlechess/start.sh`
+          - `kindlechess-kual.zip` - optional KUAL menu entry
+          NOTES
+          # strip the YAML indentation and fill in the version
+          sed -i -e "s/^          //" -e "s/@@VERSION@@/$VERSION/g" release-notes.md
+          gh release create "$TAG"             --repo "$GITHUB_REPOSITORY"             --title "KindleChess $VERSION for Kindle"             --notes-file release-notes.md             dist/kindlechess dist/kindlechess.sh             dist/kindlechess-documents.zip dist/kindlechess-kual.zip
